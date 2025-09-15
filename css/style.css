@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body {
+  width: 100%;
+  color: #069;
+  text-align: center;
+  min-height: 100vh;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(50, 50, 50);
+}
+
+.container {
+  width: 50%;
+  overflow-y: scroll;
+  height: 90vh;
+  padding: 15px 2%;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  background-color: #fff;
+  text-align: left;
+  color: #365D83;
+}
+
+.container::-webkit-scrollbar {
+  width: 14px;
+  border: 1px solid #069;
+}
+
+.container::-webkit-scrollbar-thumb {
+  background-color: #069;
+  border-radius: 6px;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 25px;
+  border: 4px solid #069;
+}
+
+.info-pessoal {
+  flex: 1;
+}
+
+.nome-barra {
+  background-color: #069;
+  padding: 15px;
+}
+
+.nome-barra h1 {
+  color: white;
+  font-size: 1.8em;
+  font-weight: normal;
+  text-align: center;
+}
+
+.contato {
+  margin-top: 10px;
+}
+
+.contato p {
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.container h3 {
+  color: #069;
+}
+
+.hr_01,
+.hr_02,
+.hr_03,
+.hr_04,
+.hr_05,
+.hr_06,
+.hr_07,
+.hr_08 {
+  border-top: medium dashed #069;
+  border-bottom: medium dashed #069;
+  height: 3px;
+  overflow: visible;
+  padding: 0;
+  text-align: center;
+  border-left: none;
+  border-right: none;
+  margin: 40px 0 25px 0;
+}
+
+.hr_01::after {
+  content: 'Objetivo';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_02::after {
+  content: 'Resumo';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_03::after {
+  content: 'Formação';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_04::after {
+  content: 'Experiência';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_05::after {
+  content: 'Ferramentas';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_06::after {
+  content: 'Idiomas';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_07::after {
+  content: 'Linguagens';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.hr_08::after {
+  content: 'Redes Sociais';
+  display: inline;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.4em;
+  padding: 0 0.3em;
+  background-color: #fff;
+}
+
+.fab {
+  cursor: pointer;
+  margin: 5px;
+  max-height: 100%;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+.fab:hover {
+  -webkit-transform: scale(1.5);
+  -moz-transform: scale(1.5);
+  transform: scale(1.5);
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    height: auto;
+    max-height: 95vh;
+    padding: 15px 4%;
+  }
+
+  .cabecalho {
+    flex-direction: column;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+
+  .foto-perfil {
+    width: 120px;
+    height: 120px;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .nome-barra h1 {
+    font-size: 1.5em;
+  }
+  
+  .contato p {
+    font-size: 0.8em;
+  }
+
+  .hr_01::after,
+  .hr_02::after,
+  .hr_03::after,
+  .hr_04::after,
+  .hr_05::after,
+  .hr_06::after,
+  .hr_07::after,
+  .hr_08::after {
+    font-size: 1.2em;
+  }
+
+  .container h3, .container h4, .container h5, .container li {
+    font-size: 0.9em;
+  }
+}
